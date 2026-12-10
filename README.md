@@ -47,7 +47,7 @@ The **Serverless Edge Compute** market is estimated at **~$15–20B ARR (2024)**
 
 ## 📦 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description | License |
+| Project | ⭐ GitHub_Stars | Description | License |
 |---------|---------|-------------|---------|
 | [Node.js](https://github.com/nodejs/node) | [![Stars](https://img.shields.io/github/stars/nodejs/node?style=social)](https://github.com/nodejs/node/stargazers) | JavaScript runtime underlying AWS Lambda, Vercel, Netlify, and many others | MIT |
 | [Deno](https://github.com/denoland/deno) | [![Stars](https://img.shields.io/github/stars/denoland/deno?style=social)](https://github.com/denoland/deno/stargazers) | Secure, TypeScript-native V8 runtime powering Deno Deploy | MIT |
@@ -61,7 +61,7 @@ The **Serverless Edge Compute** market is estimated at **~$15–20B ARR (2024)**
 | [Nuclio](https://github.com/nuclio/nuclio) | [![Stars](https://img.shields.io/github/stars/nuclio/nuclio?style=social)](https://github.com/nuclio/nuclio/stargazers) | High-performance serverless for data, I/O, and ML workloads | Apache-2.0 |
 | [Kubeless](https://github.com/kubeless/kubeless) | [![Stars](https://img.shields.io/github/stars/kubeless/kubeless?style=social)](https://github.com/kubeless/kubeless/stargazers) | Kubernetes-native serverless framework (deprecated/archived) | Apache-2.0 |
 
-> **Sorting**: By GitHub stars (descending). Star badges link directly to each project's stargazers page. Click to star! ⭐
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link directly to each project's stargazers page. Click to star! ⭐
 
 ### 🎯 Frameworks for Building Custom Systems
 
@@ -80,7 +80,7 @@ For a **self-hosted FaaS on Kubernetes**:
 
 1. **Fork** the repo
 2. **Add/edit entries** in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, category (SaaS/Open-Source), pricing, free tier, company size (for SaaS), stars (for OSS)
+3. **Include**: name, link, 1–2 sentence description, category (SaaS/Open-Source), pricing, free tier, company size (for SaaS), GitHub_Stars (for OSS)
 4. **Submit PR** with a short explanation
 
 ---
