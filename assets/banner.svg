@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#312e81;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing lines -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <!-- Particle gradient -->
+    <radialGradient id="particleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Glow filter for title -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft glow for particles -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated flowing lines in background -->
+  <g opacity="0.3">
+    <path d="M0,150 Q300,50 600,150 T1200,150" fill="none" stroke="url(#flowGradient)" stroke-width="2">
+      <animate attributeName="d" 
+        values="M0,150 Q300,50 600,150 T1200,150; M0,150 Q300,200 600,150 T1200,150; M0,150 Q300,50 600,150 T1200,150"
+        dur="8s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,180 Q300,100 600,180 T1200,180" fill="none" stroke="url(#flowGradient)" stroke-width="1.5">
+      <animate attributeName="d" 
+        values="M0,180 Q300,100 600,180 T1200,180; M0,180 Q300,220 600,180 T1200,180; M0,180 Q300,100 600,180 T1200,180"
+        dur="10s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,120 Q300,40 600,120 T1200,120" fill="none" stroke="url(#flowGradient)" stroke-width="1">
+      <animate attributeName="d" 
+        values="M0,120 Q300,40 600,120 T1200,120; M0,120 Q300,180 600,120 T1200,120; M0,120 Q300,40 600,120 T1200,120"
+        dur="12s" repeatCount="indefinite" />
+    </path>
+  </g>
+  
+  <!-- Animated particles floating -->
+  <g filter="url(#softGlow)">
+    <circle cx="150" cy="80" r="3" fill="url(#particleGradient)" opacity="0.7">
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="150;160;150" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="300" cy="220" r="2" fill="url(#particleGradient)" opacity="0.6">
+      <animate attributeName="cy" values="220;200;220" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="300;310;300" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="500" cy="60" r="4" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="60;40;60" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="500;510;500" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="700" cy="240" r="2.5" fill="url(#particleGradient)" opacity="0.6">
+      <animate attributeName="cy" values="240;260;240" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="700;690;700" dur="6.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;0.3;0.6" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="900" cy="100" r="3" fill="url(#particleGradient)" opacity="0.7">
+      <animate attributeName="cy" values="100;80;100" dur="6.5s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="900;910;900" dur="7.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.7;0.4;0.7" dur="5.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1050" cy="180" r="2" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="180;160;180" dur="4.5s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="1050;1060;1050" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  
+  <!-- Grid pattern overlay -->
+  <g opacity="0.05">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+  </g>
+  
+  <!-- Title - FOREGROUND -->
+  <text x="600" y="130" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="48" font-weight="800" fill="url(#titleGradient)" filter="url(#glow)">
+    Awesome Serverless Edge Compute
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="180" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="20" font-weight="400" fill="url(#subtitleGradient)">
+    Curated List of SaaS Platforms &amp; Open-Source Projects for Edge Runtimes, FaaS &amp; Self-Hosted Compute
+  </text>
+  
+  <!-- Decorative accent line - FOREGROUND -->
+  <g opacity="0.8">
+    <path d="M500,200 Q600,190 700,200" fill="none" stroke="url(#titleGradient)" stroke-width="3" stroke-linecap="round">
+      <animate attributeName="stroke-dasharray" values="0,200; 200,0; 0,200" dur="3s" repeatCount="indefinite" />
+    </path>
+  </g>
+  
+  <!-- Tech tags - FOREGROUND -->
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">
+    <text x="600" y="230" text-anchor="middle" fill="#60a5fa" opacity="0.8">Cloudflare Workers</text>
+    <text x="600" y="230" text-anchor="middle" fill="#a78bfa" opacity="0.8" dx="120">Deno Deploy</text>
+    <text x="600" y="230" text-anchor="middle" fill="#f472b6" opacity="0.8" dx="240">Vercel Functions</text>
+    <text x="600" y="230" text-anchor="middle" fill="#34d399" opacity="0.8" dx="-120">AWS Lambda</text>
+    <text x="600" y="230" text-anchor="middle" fill="#fbbf24" opacity="0.8" dx="-240">Fastly Compute</text>
+    <text x="600" y="250" text-anchor="middle" fill="#f87171" opacity="0.8">OpenFaaS</text>
+    <text x="600" y="250" text-anchor="middle" fill="#60a5fa" opacity="0.8" dx="100">Knative</text>
+    <text x="600" y="250" text-anchor="middle" fill="#a78bfa" opacity="0.8" dx="200">Nuclio</text>
+    <text x="600" y="250" text-anchor="middle" fill="#34d399" opacity="0.8" dx="-100">Spin</text>
+    <text x="600" y="250" text-anchor="middle" fill="#fbbf24" opacity="0.8" dx="-200">Wasmer</text>
+  </g>
+</svg>
